@@ -1,16 +1,15 @@
 ### Hi there 👋
 
-- 🔭 I’m currently working on AI/ML services in the finance sector.
-- 🌱 I’m currently learning:
-  - Temporal Knowledge Graph (TKG)
-  - Knowledge Augmented Generation (KAG)
-  - Agentic AI (OpenClaw, CrewAI, LangGraph, AgentBuilder)
-  - Corrective RAG System (https://www.analyticsvidhya.com/blog/2024/07/building-agentic-rag-systems-with-langgraph/) (https://arxiv.org/pdf/2401.15884)
-  - Density-Based Spatial Clustering of Applications with Noise (DBSCAN)
-  - Forward-Looking Active REtrieval augmented generation (FLARE)
-  - AI inference
-  - Distributed Dynamic Scaling
-- 💬 Ask me about AI/ML, and fullstack engineering.
+- 🔭 I’m currently building and evaluating AI/ML systems in the research & advisory sector.
+- 🌱 I’m currently exploring:
+  - LLM & Agentic AI Evaluation
+  - AI Observability & Tracing (Langfuse)
+  - Agentic AI & Multi-Agent Systems
+  - Knowledge Graphs & GraphRAG
+  - Advanced RAG & Context Engineering
+  - AI Inference Optimization
+  - Distributed AI Systems & Dynamic Scaling
+- 💬 Ask me about AI/ML, AI systems architecture, and full-stack engineering.
 - 📫 How to reach me: davelee@nyu.edu
 - 😄 Pronouns: he/him/his
 
