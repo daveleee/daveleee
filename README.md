@@ -9,7 +9,7 @@
   - Advanced RAG & Context Engineering
   - AI Inference Optimization
   - Distributed AI Systems & Dynamic Scaling
-- 💬 Ask me about AI/ML, AI systems architecture, and full-stack engineering.
+- 💬 Ask me about AI/ML, AI systems architecture, and software engineering.
 - 📫 How to reach me: davelee@nyu.edu
 - 😄 Pronouns: he/him/his
 
